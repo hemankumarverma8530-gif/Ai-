@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neon_purple">#A78BFA</color>
+    <color name="neon_cyan">#22D3EE</color>
+    <color name="neon_pink">#F472B6</color>
+    <color name="neon_glow">#448B5CF6</color>
+    <color name="bg_start">#0B0620</color>
+    <color name="bg_end">#0A1A33</color>
+    <color name="text_primary">#F5F3FF</color>
+    <color name="text_secondary">#A5A3C4</color>
+    <color name="glass_fill">#1AFFFFFF</color>
+    <color name="glass_stroke">#40FFFFFF</color>
+    <color name="bubble_user">#668B5CF6</color>
+    <color name="bubble_ai">#3322D3EE</color>
+</resources>

@@ -1,0 +1,3 @@
+# Is file ko "local.properties" naam se copy karo (Android Studio SDK path khud add kar deta hai)
+# sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyraAI</string>
+    <string name="tap_to_talk">Mic dabao aur bolo</string>
+    <string name="hint_type">Type a message or command…</string>
+    <string name="mic_button">Microphone</string>
+    <string name="send">Send</string>
+    <string name="settings">Settings</string>
+    <string name="choose_mode">AI mode chuno</string>
+    <string name="mode_girlfriend">❤  Girlfriend Mode</string>
+    <string name="mode_girlfriend_desc">Caring, romantic, cute replies, soft feminine voice</string>
+    <string name="mode_boyfriend">💙  Boyfriend Mode</string>
+    <string name="mode_boyfriend_desc">Protective, friendly, funny, deep conversations</string>
+    <string name="mode_normal">🤖  Normal Assistant</string>
+    <string name="mode_normal_desc">Professional, helpful, smart automation</string>
+    <string name="permissions_title">Permissions chahiye</string>
+    <string name="permissions_msg">Assistant ko ye kaam karne ke liye ye permissions chahiye:</string>
+    <string name="allow">Allow karo</string>
+    <string name="later">Baad me</string>
+    <string name="open_settings">Settings kholo</string>
+    <string name="settings_title">Settings</string>
+    <string name="sec_assistant">ASSISTANT</string>
+    <string name="sec_voice">VOICE</string>
+    <string name="sec_behavior">BEHAVIOR</string>
+    <string name="sec_system">SYSTEM</string>
+    <string name="row_name">Assistant name</string>
+    <string name="row_personality">Personality</string>
+    <string name="row_language">Language</string>
+    <string name="row_style">Response style</string>
+    <string name="row_voice_model">Voice model</string>
+    <string name="row_voice">Voice</string>
+    <string name="row_api_key">Gemini API key</string>
+    <string name="row_battery">Battery optimization</string>
+    <string name="voice_speed">Voice speed</string>
+    <string name="voice_pitch">Voice pitch</string>
+    <string name="sw_dark">Dark mode</string>
+    <string name="sw_offline">Offline mode only</string>
+    <string name="sw_autospeak">Auto speak</string>
+    <string name="sw_wake">Wake word (Hey Myra / Hey Nova)</string>
+    <string name="sw_continuous">Continuous listening (offline)</string>
+    <string name="sw_listen_open">Listen when the app opens</string>
+    <string name="clear_history">Chat history clear karo</string>
+    <string name="notif_title">MyraAI sun raha hai</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_mic">Mic</string>
+</resources>
